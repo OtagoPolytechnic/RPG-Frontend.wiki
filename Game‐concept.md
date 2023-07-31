@@ -1,5 +1,4 @@
 # Studio 5/6 project Game
-=========================
 
 
 ### Theme:
@@ -24,20 +23,20 @@
 >>> Scout
 >>> Medic
 
->> DND:
->>> Fighter
->>> Archer
->>> Mage
+> DND:
+>> Fighter
+>> Archer
+>> Mage
 
->> fantasy:
->>> Warrior
->>> Rouges
->>> Enchanter
+> fantasy:
+>> Warrior
+>> Rouges
+>> Enchanter
 
->> Special class skills ?
->>> Epidermal Enchanter - Skin have been altered by the infection, harden/
->>> Hyper-Sensory - Sense object / creature from far away/
->>> Mending - Healing/
+> Special class skills ?
+>> Epidermal Enchanter - Skin have been altered by the infection, harden/
+>> Hyper-Sensory - Sense object / creature from far away/
+>> Mending - Healing/
 
 ### Game mechanics:
 
