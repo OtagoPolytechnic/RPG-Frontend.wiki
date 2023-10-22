@@ -30,6 +30,7 @@
 		- ![image](https://github.com/OtagoPolytechnic/RPG-Frontend/assets/90590089/26fa9809-6b22-4f9f-bee6-84beb8c22eb0)
 	- In Animation
 		- OPTIONAL: Set loop time here to loop the animation (e.g idle animation). Not necessary for attack/death animations
+		- See section below for ensuring correct rotation of pose
 
 ### On the character prefab
  - Select the character prefab you want to add animations to
@@ -57,7 +58,7 @@
  - ![image](https://github.com/OtagoPolytechnic/RPG-Frontend/assets/90590089/9b04d90b-079f-497f-99cc-6be5f41a469c)
 
 ### Ensuring correct rotation
-To modify the animation so it more closely sticks to the character avatar, be sure to check all 'Bake into pose' checkboxes in the .fbx file as seen here: 
+To modify the animation so it more closely sticks to the character avatar, be sure to check all 'Bake into pose' checkboxes in the .fbx file (animation tab) as seen here: 
 ![image](https://github.com/OtagoPolytechnic/RPG-Frontend/assets/90590089/30959ad2-fea7-4a59-ba0e-055766271794)
 
 
