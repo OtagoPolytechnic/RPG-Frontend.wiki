@@ -55,6 +55,12 @@
 	- Interuption Source: Next State
  - ![image](https://github.com/OtagoPolytechnic/RPG-Frontend/assets/90590089/611ba769-bd92-48b9-8feb-8900a2fac7d8)
  - ![image](https://github.com/OtagoPolytechnic/RPG-Frontend/assets/90590089/9b04d90b-079f-497f-99cc-6be5f41a469c)
+
+### Ensuring correct rotation
+To modify the animation so it more closely sticks to the character avatar, be sure to check all 'Bake into pose' checkboxes in the .fbx file as seen here: 
+![image](https://github.com/OtagoPolytechnic/RPG-Frontend/assets/90590089/30959ad2-fea7-4a59-ba0e-055766271794)
+
+
 ### Triggering the animation from code
 From here it is as simple as toggling the created trigger to start the animation. An example of this can be seen here where 'Z' on the keyboard is used to start the 'Axe_Attack_01' animation when pressed:
 
